@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <RunConfiguration>
+    <EnvironmentVariables>
+      <RUN_HEADED>true</RUN_HEADED>
+      <OPENAI_API_KEY>your-openai-api-key-here</OPENAI_API_KEY>
+      <OPENAI_MODEL>gpt-4o-mini</OPENAI_MODEL>
+    </EnvironmentVariables>
+  </RunConfiguration>
+</RunSettings>

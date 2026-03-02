@@ -1,0 +1,19 @@
+# API keys and secrets
+tests.runsettings
+
+# Build output
+bin/
+obj/
+build-log.txt
+
+# Generated/runtime directories
+WizardRecon/
+GeneratedTests/
+ZephyrExports/
+VisualTesting/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
